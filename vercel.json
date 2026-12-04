@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/skrining-tumbuh-kembang-anak-pekanbaru/index.html", "destination": "/skrining-tumbuh-kembang-anak-pekanbaru/", "permanent": true },
+    { "source": "/terapi-wicara-anak-pekanbaru/index.html", "destination": "/terapi-wicara-anak-pekanbaru/", "permanent": true },
+    { "source": "/terapi-okupasi-anak-pekanbaru/index.html", "destination": "/terapi-okupasi-anak-pekanbaru/", "permanent": true },
+    { "source": "/terapi-perilaku-anak-pekanbaru/index.html", "destination": "/terapi-perilaku-anak-pekanbaru/", "permanent": true },
+    { "source": "/terapi-remedial-anak-pekanbaru/index.html", "destination": "/terapi-remedial-anak-pekanbaru/", "permanent": true }
+  ]
+}
