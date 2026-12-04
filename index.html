@@ -8,6 +8,35 @@
   <link rel="shortcut icon" type="image/jpeg" href="calthera.jpg?v=2" />
   <link rel="apple-touch-icon" href="calthera.jpg?v=2" />
   <meta name="description" content="Calthera adalah klinik psikologi & tumbuh kembang anak di Pekanbaru. Screening, terapi anak, konseling, asesmen psikologis, dan psikoterapi." />
+  <link rel="canonical" href="https://www.calthera.id/">
+  <link rel="preload" as="image" href="/assets-hero-768.webp" media="(max-width: 600px)">
+  <link rel="preload" as="image" href="/assets-hero-1536.webp" media="(min-width: 601px)">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["LocalBusiness", "MedicalClinic"],
+    "@id": "https://www.calthera.id/#calthera",
+    "name": "Calthera",
+    "url": "https://www.calthera.id/",
+    "image": "https://www.calthera.id/assetsclinic-1.jpg",
+    "telephone": "+6285219920373",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jl. Belimbing No.100H, Wonorejo, Kec. Marpoyan Damai",
+      "addressLocality": "Pekanbaru",
+      "addressRegion": "Riau",
+      "postalCode": "28122",
+      "addressCountry": "ID"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "09:00",
+      "closes": "17:00"
+    },
+    "sameAs": "https://www.instagram.com/calthera.id/"
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&display=swap" rel="stylesheet">
@@ -309,7 +338,7 @@
       content: "";
       position: absolute;
       inset: 0;
-      background-image: url("assetshero-illustration.png");
+      background-image: url("/assets-hero-1536.webp");
       background-repeat: no-repeat;
       background-position: center right;
       background-size: cover;
@@ -317,6 +346,9 @@
       pointer-events: none;
       filter: saturate(1.05) brightness(1.01);
       transform: scale(1.03);
+    }
+    @media (max-width: 600px) {
+      .hero-card::after { background-image: url("/assets-hero-768.webp"); }
     }
     .hero-card::before {
       content: "";
@@ -1216,7 +1248,7 @@
                   </p>
                   <div class="cta cta-clean">
                     <a class="btn primary cta-main" href="https://wa.me/6285219920373" target="_blank" rel="noopener">Konsultasi via WhatsApp</a>
-                    <a class="btn booking-soft cta-main" href="https://app.calthera.id/" target="_blank" rel="noopener">Booking Konseling Online</a>
+                    <a class="btn booking-soft cta-main" href="https://app.calthera.id/booking" target="_blank" rel="noopener">Booking Konseling Online</a>
                     <div class="cta-secondary-row">
                       <a class="btn secondary" href="#kontak">Lokasi &amp; Jam Buka</a>
                       <a class="btn ghost" href="#layanan">Lihat Layanan</a>
@@ -1240,8 +1272,8 @@
         </div>
 
         <div class="online-service-banner">
-          <img src="assetsonline-counseling-mobile.png" alt="Layanan online Calthera">
-          <a class="banner-hotspot booking" href="https://app.calthera.id/" target="_blank" rel="noopener" aria-label="Booking Konseling Online">Booking Konseling Online</a>
+          <img src="/assets-online-1104.webp" srcset="/assets-online-640.webp 640w, /assets-online-1104.webp 1104w" sizes="(max-width: 700px) 100vw, 1104px" width="1104" height="740" loading="lazy" decoding="async" alt="Layanan online Calthera">
+          <a class="banner-hotspot booking" href="https://app.calthera.id/booking" target="_blank" rel="noopener" aria-label="Booking Konseling Online">Booking Konseling Online</a>
           <a class="banner-hotspot admin" href="https://wa.me/6285219920373" target="_blank" rel="noopener" aria-label="Tanya Admin via WhatsApp">Tanya Admin</a>
         </div>
 
@@ -1254,7 +1286,7 @@
             </div>
           </div>
           <div class="caption-actions">
-            <a class="btn primary" href="https://app.calthera.id/" target="_blank" rel="noopener">Booking Konseling Online</a>
+            <a class="btn primary" href="https://app.calthera.id/booking" target="_blank" rel="noopener">Booking Konseling Online</a>
             <a class="btn ghost" href="https://wa.me/6285219920373" target="_blank" rel="noopener">Tanya Admin</a>
           </div>
         </div>
@@ -1267,11 +1299,11 @@
               Konseling online bisa dibooking langsung melalui aplikasi. Asesmen potensi diri / pengembangan karir online tetap melalui admin WhatsApp.
             </p>
             <div class="online-service-mobile-actions">
-              <a class="btn primary" href="https://app.calthera.id/" target="_blank" rel="noopener">Booking Online</a>
+              <a class="btn primary" href="https://app.calthera.id/booking" target="_blank" rel="noopener">Booking Online</a>
               <a class="btn ghost" href="https://wa.me/6285219920373" target="_blank" rel="noopener">Tanya Admin</a>
             </div>
             <div class="online-service-mobile-illustration" aria-hidden="true">
-              <img src="assetsonline-counseling-mobile.png" alt="">
+              <img src="/assets-online-640.webp" width="640" height="429" loading="lazy" decoding="async" alt="">
             </div>
           </div>
         </div>
@@ -1319,7 +1351,7 @@
             <ul>
               <li>Screening Tumbuh Kembang</li>
               <li>Screening Terapi</li>
-              <li>Terapi Wicara</li>
+              <li><a href="/terapi-wicara-anak-pekanbaru/" style="color:#27583a;text-decoration:underline;text-underline-offset:3px">Terapi Wicara Anak di Pekanbaru</a></li>
               <li>Terapi Okupasi</li>
               <li>Terapi Perilaku</li>
               <li>Sensori Integrasi</li>
@@ -1421,7 +1453,7 @@
             <p>Isi formulir di bawah dan tim kami akan segera menghubungi Anda melalui WhatsApp untuk konfirmasi jadwal. Untuk konseling online, Anda dapat langsung memilih jadwal melalui aplikasi booking Calthera.</p>
             <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap;">
               <a class="btn primary" href="https://wa.me/6285219920373" target="_blank" rel="noopener">Daftar via WhatsApp</a>
-              <a class="btn booking-soft" href="https://app.calthera.id/" target="_blank" rel="noopener">Booking Konseling Online</a>
+              <a class="btn booking-soft" href="https://app.calthera.id/booking" target="_blank" rel="noopener">Booking Konseling Online</a>
             </div>
           </div>
 
